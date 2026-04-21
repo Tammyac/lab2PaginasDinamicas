@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+</head>
+<body>
+
+<header>
+    <h1>Formulario de Contacto</h1>
+</header>
+
+<main>
+    <form action="#" method="POST">
+
+        <fieldset>
+            <legend>Datos Personales</legend>
+
+            <label for="nombre">Nombre completo:</label><br>
+            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre completo"><br><br>
+
+            <label for="email">Correo electrónico:</label><br>
+            <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com"><br><br>
+
+            <label for="telefono">Teléfono:</label><br>
+            <input type="tel" id="telefono" name="telefono" placeholder="8888-8888"><br><br>
+
+            <label for="fecha">Fecha de nacimiento:</label><br>
+            <input type="date" id="fecha" name="fecha"><br><br>
+
+            <label for="pais">País:</label><br>
+            <select id="pais" name="pais">
+                <option value="">Seleccionar</option>
+                <option value="cr">Costa Rica</option>
+                <option value="mx">México</option>
+                <option value="co">Colombia</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Preferencias</legend>
+
+            <p>Género:</p>
+            <input type="radio" id="femenino" name="genero" value="femenino">
+            <label for="femenino">Femenino</label><br>
+
+            <input type="radio" id="masculino" name="genero" value="masculino">
+            <label for="masculino">Masculino</label><br><br>
+
+            <p>Temas de interés:</p>
+            <input type="checkbox" id="html" name="intereses" value="html">
+            <label for="html">HTML</label><br>
+
+            <input type="checkbox" id="css" name="intereses" value="css">
+            <label for="css">CSS</label><br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="5" cols="30" placeholder="Escribe tu mensaje aquí"></textarea>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+
+    </form>
+</main>
+
+</body>
+</html>
