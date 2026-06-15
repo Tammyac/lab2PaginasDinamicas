@@ -2,66 +2,75 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tammy Astua</title>
-    <link rel="stylesheet"
-          href="css/estilos.css">
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
-<header>
-    <div class="contenedor">
-        <h1>Tammy Astua Camacho</h1>
-        <nav>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#sobre-mi">Sobre Mí</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-            </ul>
-        </nav>
+<header class="header">
+    <div class="logo">
+        <h1>Tammy Astua</h1>
     </div>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="paginas/habilidades.html">Habilidades</a></li>
+            <li><a href="paginas/proyectos.html">Proyectos</a></li>
+            <li><a href="paginas/contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
 </header>
 
-<main class="contenedor">
-    <section id="inicio">
-        <h2>Bienvenidoss!!</h2>
-        <img src="img/img_2.png" alt="Foto de Tammy Astua" width="250" height="250">
-        <p>Mi nombre es <strong>Tammy Astua</strong> y soy estudiante de la
-            <em>Universidad Nacional</em>. Me gusta tejer e ir el gimnasio.</p>
-        <p>
-            Mi página favorita para aprender a programar es
-            <a href="https://www.udemy.com/es/courses/free/" target="_blank">
-                Udemy
-            </a>
-        </p>
+<main>
+
+    <section id="inicio" class="contenedor">
+        <div class="hero">
+            <div class="hero-texto">
+                <h2>Hola, soy Tammy Astua</h2>
+                <a href="paginas/proyectos.html" class="boton">Ver mis proyectos</a>
+            </div>
+        </div>
+
+        <div class="sobre-mi">
+            <div class="sobre-mi-imagen">
+                <img src="img/img_4.png" alt="Foto o imagen de Tammy Astua">
+            </div>
+
+            <div class="sobre-mi-texto">
+                <h2>Sobre mí</h2>
+                <p>
+                    Mi nombre es <strong>Tammy Astua</strong> y soy estudiante de la
+                    <em>Universidad Nacional</em>. Me gusta tejer e ir al gimnasio.
+                </p>
+                <p>
+                    Mi página favorita para aprender a programar es
+                    <a href="https://www.udemy.com/es/courses/free/" target="_blank">Udemy</a>.
+                </p>
+            </div>
+        </div>
     </section>
 
-    <section id="habilidades">
-        <h2>Mis habilidades</h2>
-        <ul>
-            <li>Aprendi a tejer por si sola</li>
-            <li> Programar (mas o menos)</li>
-            <li>Trabajo en equipo</li>
-            <li>Responsabilidad</li>
-            <li>Ser proactiva</li>
-        </ul>
-    </section>
 
-    <section id="proyectos">
-        <h2>Mis proyectos</h2>
-        <ol>
-            <li>Proyecto #1</li>
-            <li>Proyecto #2</li>
-            <li>Proyecto #3</li>
-            <li>Emprendimiento de tejidos a mano</li>
-        </ol>
-    </section>
 </main>
 
-<footer>
-    <p>&copy; Tammy Astua 2026</p>
+<footer class="footer">
+    <div class="footer-col">
+        <h3>Tammy Astua 2026</h3>
+    </div>
+
+    <div class="footer-col">
+        <h3>Enlaces</h3>
+        <p><a href="#inicio">Inicio</a></p>
+        <p><a href="paginas/proyectos.html">Proyectos</a></p>
+        <p><a href="paginas/contacto.html">Contacto</a></p>
+    </div>
+
+    <div class="footer-col">
+        <h3>Contacto</h3>
+        <p>Ubicación: Costa Rica</p>
+    </div>
 </footer>
 
 </body>
